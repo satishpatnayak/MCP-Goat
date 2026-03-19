@@ -1,0 +1,23 @@
+[project]
+name = "mcp-goat"
+version = "0.1.0"
+description = "A deliberately vulnerable MCP application for learning MCP security (OWASP MCP Top 10)"
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.11"
+dependencies = [
+    "mcp>=1.0",
+    "click>=8.0",
+    "pyyaml>=6.0",
+    "rich>=13.0",
+]
+
+[project.scripts]
+mcp-goat = "mcp_goat.cli:main"
+
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]

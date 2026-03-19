@@ -1,0 +1,2 @@
+[console_scripts]
+mcp-goat = mcp_goat.cli:main
