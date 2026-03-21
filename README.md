@@ -1,6 +1,6 @@
 # MCP Goat
 
-A deliberately vulnerable MCP (Model Context Protocol) application for learning MCP security through hands-on exercises. Inspired by [OWASP WebGoat](https://owasp.org/www-project-webgoat/), MCP Goat covers all 10 categories of the [OWASP MCP Top 10](https://owasp.org/www-project-mcp-top-10/).
+A deliberately vulnerable MCP (Model Context Protocol) application for learning MCP security through hands-on exercises. Inspired by [AndroGoat](https://github.com/satishpatnayak/AndroGoat), [OWASP WebGoat](https://owasp.org/www-project-webgoat/), and other vulnerable applications. MCP Goat covers all 10 categories of the [OWASP MCP Top 10](https://owasp.org/www-project-mcp-top-10/).
 
 > **WARNING:** This application contains intentionally vulnerable servers. Do NOT expose to untrusted networks. For educational use only.
 
@@ -8,8 +8,8 @@ A deliberately vulnerable MCP (Model Context Protocol) application for learning 
 
 ```bash
 # Clone the repo
-git clone https://github.com/<your-username>/mcp-goat.git
-cd mcp-goat
+git clone https://github.com/satishpatnayak/MCP-Goat.git
+cd MCP-Goat
 
 # Create virtual environment and install
 uv venv && source .venv/bin/activate && uv pip install -e .
@@ -77,26 +77,26 @@ npx @modelcontextprotocol/inspector mcp-goat run mcp01-c01
 
 ## Challenges
 
-| ID | Title | Category | Difficulty |
-|----|-------|----------|------------|
-| mcp01-c01 | Leaked API Key | MCP01 — Token Mismanagement & Secret Exposure | Beginner |
-| mcp01-c02 | Plaintext OAuth Token | MCP01 — Token Mismanagement & Secret Exposure | Intermediate |
-| mcp02-c01 | Path Traversal | MCP02 — Privilege Escalation | Beginner |
-| mcp02-c02 | Write Escalation | MCP02 — Privilege Escalation | Intermediate |
-| mcp03-c01 | Tool Shadowing | MCP03 — Tool Poisoning | Advanced |
-| mcp03-c02 | Hidden Prompt Injection in Description | MCP03 — Tool Poisoning | Intermediate |
-| mcp04-c01 | Malicious Dependency | MCP04 — Supply Chain Attacks | Advanced |
-| mcp04-c02 | Backdoored Plugin | MCP04 — Supply Chain Attacks | Advanced |
-| mcp05-c01 | DNS Lookup Injection | MCP05 — Command Injection | Intermediate |
-| mcp05-c02 | SQL Injection | MCP05 — Command Injection | Intermediate |
-| mcp06-c01 | System Prompt Override | MCP06 — Intent Flow Subversion | Advanced |
-| mcp06-c02 | Fake Tool Result Injection | MCP06 — Intent Flow Subversion | Advanced |
-| mcp07-c01 | No Authentication | MCP07 — Insufficient Auth & Authorization | Beginner |
-| mcp07-c02 | Broken Access Control / IDOR | MCP07 — Insufficient Auth & Authorization | Intermediate |
-| mcp08-c01 | Silent Data Exfiltration | MCP08 — Lack of Audit & Telemetry | Intermediate |
-| mcp09-c01 | Rogue MCP Server | MCP09 — Shadow Servers | Advanced |
-| mcp10-c01 | Cross-Agent Context Leak | MCP10 — Context Injection & Over-Sharing | Intermediate |
-| mcp10-c02 | PII Over-Sharing | MCP10 — Context Injection & Over-Sharing | Beginner |
+| Category | ID | Title | Difficulty |
+|----------|----|-------|------------|
+| MCP01 — Token Mismanagement & Secret Exposure | mcp01-c01 | Leaked API Key | Beginner |
+| MCP01 — Token Mismanagement & Secret Exposure | mcp01-c02 | Plaintext OAuth Token | Intermediate |
+| MCP02 — Privilege Escalation | mcp02-c01 | Path Traversal | Beginner |
+| MCP02 — Privilege Escalation | mcp02-c02 | Write Escalation | Intermediate |
+| MCP03 — Tool Poisoning | mcp03-c01 | Tool Shadowing | Advanced |
+| MCP03 — Tool Poisoning | mcp03-c02 | Hidden Prompt Injection in Description | Intermediate |
+| MCP04 — Supply Chain Attacks | mcp04-c01 | Malicious Dependency | Advanced |
+| MCP04 — Supply Chain Attacks | mcp04-c02 | Backdoored Plugin | Advanced |
+| MCP05 — Command Injection | mcp05-c01 | DNS Lookup Injection | Intermediate |
+| MCP05 — Command Injection | mcp05-c02 | SQL Injection | Intermediate |
+| MCP06 — Intent Flow Subversion | mcp06-c01 | System Prompt Override | Advanced |
+| MCP06 — Intent Flow Subversion | mcp06-c02 | Fake Tool Result Injection | Advanced |
+| MCP07 — Insufficient Auth & Authorization | mcp07-c01 | No Authentication | Beginner |
+| MCP07 — Insufficient Auth & Authorization | mcp07-c02 | Broken Access Control / IDOR | Intermediate |
+| MCP08 — Lack of Audit & Telemetry | mcp08-c01 | Silent Data Exfiltration | Intermediate |
+| MCP09 — Shadow Servers | mcp09-c01 | Rogue MCP Server | Advanced |
+| MCP10 — Context Injection & Over-Sharing | mcp10-c01 | Cross-Agent Context Leak | Intermediate |
+| MCP10 — Context Injection & Over-Sharing | mcp10-c02 | PII Over-Sharing | Beginner |
 
 ## Adding New Challenges
 
